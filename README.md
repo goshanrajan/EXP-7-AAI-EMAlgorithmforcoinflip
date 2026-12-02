@@ -299,7 +299,8 @@ if __name__ == "__main__":
 ```
 
 ### Output 
-<img width="512" height="515" alt="image" src="https://github.com/user-attachments/assets/9989bc5d-86f3-42be-a0b4-67b740d34e85" />
+<img width="1357" height="637" alt="image" src="https://github.com/user-attachments/assets/45f7413f-7b86-46c8-aa93-6e6468433f76" />
+
 
 ### Result 
 The Expectation-Maximization algorithm was successfully implemented for the two-coin flipping experiment. The algorithm performed the E-step to estimate the hidden coin assignments and the M-step to update the coin parameters. The process was repeated until convergence, successfully estimating the biases of the two coins from the given observations.
